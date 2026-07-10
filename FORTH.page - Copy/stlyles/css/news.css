@@ -1,0 +1,218 @@
+@font-face {
+  font-family: "ImpactFallback";
+  src: local("Impact"), local("Arial Black");
+}
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body.news-page {
+  background: #080808;
+  color: #ddd;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 64px;
+  background: rgba(8, 8, 8, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.logo-wrap:hover .logo {
+  transform: rotate(5deg);
+}
+
+.brand-text {
+  margin-left: 10px;
+  font-family: Impact, "ImpactFallback", sans-serif;
+  color: #ff007f;
+  text-shadow: 0 0 8px rgba(255, 0, 127, 0.18);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.main-nav .nav-link {
+  color: #888888;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.main-nav .nav-link.active {
+  color: #39ff14;
+  text-shadow: 0 0 8px rgba(57, 255, 20, 0.12);
+  font-weight: 800;
+}
+
+/* Banner */
+.page-banner {
+  height: 25vh;
+  min-height: 160px;
+  color: #ffffff;
+}
+
+.page-banner h1 {
+  font-family: Impact, "ImpactFallback", sans-serif;
+  font-size: clamp(28px, 4vw, 56px);
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.page-banner .subhead {
+  margin-top: 8px;
+  color: #888888;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+/* Main feed */
+.featured-article {
+  background: transparent;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.featured-media {
+  height: 320px;
+  background-size: cover;
+  background-position: center;
+  filter: contrast(0.85) saturate(0.8) brightness(0.45) grayscale(0.05);
+}
+
+.featured-body {
+  background: linear-gradient(180deg, rgba(8, 8, 8, 0.35), rgba(8, 8, 8, 0.6));
+}
+
+.featured-article .meta {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #ff007f;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.featured-article h2 {
+  font-family: Impact, "ImpactFallback", sans-serif;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.featured-article .excerpt {
+  color: #cccccc;
+}
+
+.read-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #39ff14;
+  text-decoration: none;
+  position: relative;
+}
+
+.read-link:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 2px;
+  background: transparent;
+  transition: background 0.18s ease;
+}
+
+.read-link:hover:after {
+  background: #39ff14;
+}
+
+/* Side updates */
+.side-updates .tag {
+  color: #888888;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.side-updates h4 {
+  font-family: Impact, "ImpactFallback", sans-serif;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+}
+
+.side-updates .small {
+  color: #999999;
+  font-size: 14px;
+}
+
+/* Newsletter banner */
+.newsletter-banner {
+  background: #c7ff00;
+}
+
+.newsletter-banner h3 {
+  font-family: Impact, "ImpactFallback", sans-serif;
+  color: #006241;
+  margin: 0 0 6px 0;
+}
+
+.newsletter-banner p {
+  color: #006241;
+  margin: 0;
+}
+
+.newsletter-banner .form-control {
+  max-width: 320px;
+  background: #fff;
+  border: 0;
+}
+
+.join-btn {
+  background: #006241;
+  color: #fff;
+  font-weight: 700;
+  border: 0;
+}
+
+/* Footer */
+.site-footer {
+  background: transparent;
+  color: #888888;
+}
+
+.site-footer .footer-logo img {
+  width: 56px;
+}
+
+.site-footer .social a {
+  color: #888888;
+  transition: color 0.18s ease;
+}
+
+.site-footer .social a:hover {
+  color: #ff007f;
+}
+
+@media (max-width: 767px) {
+  .featured-media {
+    height: 200px;
+  }
+  .brand-text {
+    display: none;
+  }
+  .main-nav .nav {
+    gap: 8px;
+  }
+}/*# sourceMappingURL=news.css.map */
